@@ -1,0 +1,7 @@
+risk,likelihood,impact,category,mitigation,assessment
+Battery safety & product quality,4,5,Product / operational,"Cell qualification, BMS validation, supplier controls, field monitoring and incident escalation.",Analytical priority
+Supply-chain concentration,4,4,Strategic / operational,"Supplier diversification, long-term sourcing arrangements and inventory resilience.",Analytical priority
+Regulatory and subsidy changes,3,5,Regulatory,"Regulatory monitoring, scenario planning and compliance ownership.",Analytical priority
+Cybersecurity & connected vehicle data,4,4,Technology / privacy,"Secure-by-design engineering, access controls, vulnerability management and incident response.",Analytical priority
+Liquidity and scale-up execution,3,5,Financial / strategic,"Cash runway monitoring, capacity utilisation, disciplined capex and operating milestones.",Analytical priority
+Workplace conduct and talent retention,3,3,People / conduct,"Speak-up channels, anti-harassment controls, training and non-retaliation monitoring.",Analytical priority
